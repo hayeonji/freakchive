@@ -1,0 +1,5 @@
+{
+  "name": "freakchive",
+  "private": true,
+  "engines": { "node": ">=20" }
+}

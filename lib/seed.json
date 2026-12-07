@@ -1,0 +1,704 @@
+[
+{
+"id": "s00",
+"word": "김하민",
+"lang": "ko",
+"pos": "명사",
+"roots": "김 김빠지다 · 하 한숨 \"하...\" · 민 민망하다",
+"meaning": "던진 농담이 허공에 떨어져 혼자 김이 빠지고, 휴대폰을 괜히 들여다보며 수습하는 순간.",
+"examples": [
+"단톡에 드립 쳤는데 1이 안 사라져. 나 지금 김하민 중이야."
+],
+"createdAt": 1794306006949,
+"seedViews": 41
+},
+{
+"id": "s01",
+"word": "김하민",
+"lang": "ko",
+"pos": "동사",
+"roots": "김 김밥 · 하 하나만 · 민 민폐",
+"meaning": "다 같이 먹는 음식에서 마지막 하나를 아무도 못 집고 서로 눈치만 보게 만들다.",
+"examples": [
+"마지막 김밥 하나 두고 셋이서 김하민하고 있었어."
+],
+"createdAt": 1794349206949,
+"seedViews": 0
+},
+{
+"id": "s02",
+"word": "하연지",
+"lang": "ko",
+"pos": "명사",
+"roots": "하 하루 · 연 연장 · 지 지친",
+"meaning": "마감 직전에 '하루만 더'를 외치며 스스로 기한을 늘리고 결국 더 지치는 상태.",
+"examples": [
+"이번 과제도 하연지 각이다, 내일의 내가 하겠지."
+],
+"createdAt": 1794392406949,
+"seedViews": 33
+},
+{
+"id": "s03",
+"word": "은재콩",
+"lang": "ko",
+"pos": "명사",
+"roots": "은 은근히 · 재 재다 · 콩 콩닥",
+"meaning": "관심 없는 척 은근히 재면서도 알림 하나에 심장이 콩닥거리는 연애 초반의 상태.",
+"examples": [
+"답장 3분 뒤에 하자. 나 지금 은재콩이야."
+],
+"createdAt": 1794435606949,
+"seedViews": 28
+},
+{
+"id": "s04",
+"word": "homework",
+"lang": "en",
+"pos": "명사",
+"roots": "home 집 · work 일 · 집에서도 일",
+"meaning": "퇴근하고 집에 와서도 노트북을 다시 여는 일. 집이 일터가 되어 버린 저녁.",
+"examples": [
+"오늘도 homework 확정. 침대에서 슬랙 보는 중."
+],
+"createdAt": 1794478806949,
+"seedViews": 37
+},
+{
+"id": "s05",
+"word": "눕고싶다",
+"lang": "ko",
+"pos": "형용사",
+"roots": "눕 눕다 · 고 고속 · 싶다 욕망",
+"meaning": "몸은 서 있지만 영혼은 이미 수평이 된 상태.",
+"examples": [
+"회의 10분 남았는데 벌써 눕고싶다 레벨 MAX."
+],
+"createdAt": 1794522006949,
+"seedViews": 30
+},
+{
+"id": "s06",
+"word": "zzz",
+"lang": "en",
+"pos": "감탄사",
+"roots": "z z z 코골이 · 만화 속 잠",
+"meaning": "대화 중 상대가 지루하다는 걸 들키지 않으려 리액션만 자동 재생하는 상태.",
+"examples": [
+"교수님 말씀은 존경하지만 지금 나 zzz야."
+],
+"createdAt": 1794565206949,
+"seedViews": 9
+},
+{
+"id": "s07",
+"word": "뷴조엣",
+"lang": "ko",
+"pos": "명사",
+"roots": "뷴 분위기 · 조 조명 · 엣 에스테틱",
+"meaning": "실제 맛보다 조명과 소품 때문에 기억에 남는 카페.",
+"examples": [
+"커피 맛은 기억 안 나는데 거기 완전 뷴조엣이었어."
+],
+"createdAt": 1794608406949,
+"seedViews": 6
+},
+{
+"id": "s08",
+"word": "망했다",
+"lang": "ko",
+"pos": "감탄사",
+"roots": "망 망각 · 했 했다 · 다 다 했다",
+"meaning": "분명 다 했다고 생각했는데 제출 버튼만 안 누른 걸 알게 된 순간.",
+"examples": [
+"파일은 다 만들었는데 업로드를 안 했어. 망했다."
+],
+"createdAt": 1794651606949,
+"seedViews": 22
+},
+{
+"id": "s09",
+"word": "qwerty",
+"lang": "en",
+"pos": "명사",
+"roots": "키보드 첫 줄 · 아무 말 · 손 풀기",
+"meaning": "할 말이 없어서 키보드 위를 손가락으로만 두드리며 바쁜 척하는 행동.",
+"examples": [
+"팀장님 지나갈 때 qwerty 하는 거 다 보였어."
+],
+"createdAt": 1794694806949,
+"seedViews": 5
+},
+{
+"id": "s10",
+"word": "캣졉",
+"lang": "ko",
+"pos": "동사",
+"roots": "캣 고양이 · 졉 접다",
+"meaning": "고양이처럼 몸을 최대한 작게 접어 지하철 좌석 틈에 끼어 앉다.",
+"examples": [
+"출근길에 캣졉해서 겨우 앉았다."
+],
+"createdAt": 1794738006949,
+"seedViews": 12
+},
+{
+"id": "s11",
+"word": "Monday",
+"lang": "en",
+"pos": "명사",
+"roots": "Mon 문 · day 날 · 문 열리는 날",
+"meaning": "주말 동안 닫아 둔 걱정의 문이 한꺼번에 열리는 날.",
+"examples": [
+"일요일 밤 11시부터 이미 Monday 시작됨."
+],
+"createdAt": 1794781206949,
+"seedViews": 26
+},
+{
+"id": "s12",
+"word": "을샤",
+"lang": "ko",
+"pos": "감탄사",
+"roots": "을 을의 입장 · 샤 샤우팅",
+"meaning": "을의 입장이라 큰소리는 못 치고 속으로만 기합을 넣는 소리.",
+"examples": [
+"클라이언트 수정 7차 받고 조용히 을샤."
+],
+"createdAt": 1794824406949,
+"seedViews": 3
+},
+{
+"id": "s13",
+"word": "귀찮아",
+"lang": "ko",
+"pos": "형용사",
+"roots": "귀 귀가 · 찮 차다 · 아 아무것도",
+"meaning": "집에 귀가하자마자 모든 기능이 꺼져 아무것도 안 하고 싶은 상태.",
+"examples": [
+"씻어야 되는데 귀찮아 모드라 소파랑 한몸됨."
+],
+"createdAt": 1794867606949,
+"seedViews": 19
+},
+{
+"id": "s14",
+"word": "꾸앵스",
+"lang": "ko",
+"pos": "명사",
+"roots": "꾸 꾸미다 · 앵 앵그리 · 스 스타일",
+"meaning": "잔뜩 꾸미고 나왔는데 약속이 취소돼 화가 난 채 거울 셀카만 찍는 상황.",
+"examples": [
+"풀메했는데 친구가 파토 냄. 꾸앵스 셀카 투척."
+],
+"createdAt": 1794910806949,
+"seedViews": 8
+},
+{
+"id": "s15",
+"word": "67",
+"lang": "en",
+"pos": "명사",
+"roots": "6 육 · 7 칠 · 육체 칠렐레",
+"meaning": "몸은 출근했지만 정신은 칠렐레팔렐레 딴 데 가 있는 상태.",
+"examples": [
+"오늘 컨디션 완전 67이야."
+],
+"createdAt": 1794954006949,
+"seedViews": 35
+},
+{
+"id": "s16",
+"word": "67",
+"lang": "en",
+"pos": "감탄사",
+"roots": "six seven · 쉬쉬 · 세븐 세상",
+"meaning": "의미는 없지만 일단 외치면 다 같이 웃게 되는 말.",
+"examples": [
+"선생님이 6이랑 7 말하는 순간 반 전체가 67."
+],
+"createdAt": 1794997206949,
+"seedViews": 0
+},
+{
+"id": "s17",
+"word": "뮤댜몉",
+"lang": "ko",
+"pos": "명사",
+"roots": "뮤 뮤직 · 댜 다다다 · 몉 몇 곡",
+"meaning": "플레이리스트에서 첫 곡 몇 초만 듣고 계속 넘기는 행동.",
+"examples": [
+"노래 고르다 뮤댜몉하느라 30분 날림."
+],
+"createdAt": 1795040406949,
+"seedViews": 2
+},
+{
+"id": "s18",
+"word": "hello",
+"lang": "en",
+"pos": "감탄사",
+"roots": "hell 지옥 · o 오",
+"meaning": "지옥 같은 하루의 시작을 밝게 포장하는 첫인사.",
+"examples": [
+"hello~ 오늘도 잘 부탁드려요 (속으로 울면서)."
+],
+"createdAt": 1795083606949,
+"seedViews": 7
+},
+{
+"id": "s19",
+"word": "설아닝",
+"lang": "ko",
+"pos": "명사",
+"roots": "설 설레다 · 아닝 아닌",
+"meaning": "설렌다고 하기엔 아니고, 아니라고 하기엔 설레는 애매한 감정.",
+"examples": [
+"걔랑은 설아닝 단계야."
+],
+"createdAt": 1795126806949,
+"seedViews": 24
+},
+{
+"id": "s20",
+"word": "bruh",
+"lang": "en",
+"pos": "감탄사",
+"roots": "br 브레이크 · uh 어",
+"meaning": "상대의 말이 너무 어이없어 사고가 브레이크 걸린 소리.",
+"examples": [
+"택배가 옆집 갔대. bruh."
+],
+"createdAt": 1795170006949,
+"seedViews": 29
+},
+{
+"id": "s21",
+"word": "녹퇴",
+"lang": "ko",
+"pos": "명사",
+"roots": "녹 녹다 · 퇴 퇴근",
+"meaning": "하루 종일 녹아내린 채 퇴근하는 상태.",
+"examples": [
+"오늘 녹퇴야. 아무도 말 걸지 마."
+],
+"createdAt": 1795213206949,
+"seedViews": 4
+},
+{
+"id": "s22",
+"word": "apple",
+"lang": "en",
+"pos": "명사",
+"roots": "app 앱 · le 레벨업",
+"meaning": "사과하려다 앱만 켜고 결국 이모티콘으로 대신하는 행동.",
+"examples": [
+"미안하단 말 대신 apple 했어. 곰돌이 이모티콘으로."
+],
+"createdAt": 1795256406949,
+"seedViews": 1
+},
+{
+"id": "s23",
+"word": "큔치",
+"lang": "ko",
+"pos": "명사",
+"roots": "큐 큐티 · 눈치",
+"meaning": "귀여운 척으로 눈치 없는 상황을 무마하는 기술.",
+"examples": [
+"늦어 놓고 큔치로 넘어가려고?"
+],
+"createdAt": 1795299606949,
+"seedViews": 11
+},
+{
+"id": "s24",
+"word": "심심해",
+"lang": "ko",
+"pos": "형용사",
+"roots": "심 심장 · 심 심연 · 해 해결",
+"meaning": "심장이 텅 빈 것 같은데 해결할 방법이 스크롤밖에 없는 상태.",
+"examples": [
+"할 거 많은데 심심해. 이상하지?"
+],
+"createdAt": 1795342806949,
+"seedViews": 14
+},
+{
+"id": "s25",
+"word": "앗쳐핀퓰",
+"lang": "ko",
+"pos": "감탄사",
+"roots": "앗 놀람 · 쳐 치다 · 핀 핀트 · 퓰 퓰리처",
+"meaning": "방금 보낸 메시지에서 오타를 발견했는데 이미 상대가 읽어 버린 순간.",
+"examples": [
+"앗쳐핀퓰 단톡에 오타 냈어."
+],
+"createdAt": 1795386006949,
+"seedViews": 13
+},
+{
+"id": "s26",
+"word": "meh",
+"lang": "en",
+"pos": "감탄사",
+"roots": "m 음 · eh 에",
+"meaning": "좋지도 싫지도 않지만 굳이 말하기 귀찮은 평가.",
+"examples": [
+"그 영화? meh."
+],
+"createdAt": 1795429206949,
+"seedViews": 10
+},
+{
+"id": "s27",
+"word": "훅벙몹",
+"lang": "ko",
+"pos": "명사",
+"roots": "훅 갑자기 · 벙 번개 · 몹 무리",
+"meaning": "갑자기 잡힌 번개 모임에 우르르 몰려가는 사람들.",
+"examples": [
+"퇴근하고 훅벙몹 합류했다."
+],
+"createdAt": 1795472406949,
+"seedViews": 3
+},
+{
+"id": "s28",
+"word": "teacher",
+"lang": "en",
+"pos": "명사",
+"roots": "tea 차 · cher 쳐",
+"meaning": "회의 때 차만 마시며 고개만 쳐 주는 사람.",
+"examples": [
+"오늘 회의 나는 teacher 역할만 했어."
+],
+"createdAt": 1795515606949,
+"seedViews": 4
+},
+{
+"id": "s29",
+"word": "라슴",
+"lang": "ko",
+"pos": "명사",
+"roots": "라 라면 · 슴 가슴",
+"meaning": "밤 12시에 라면 물 올리며 가슴 한편이 찔리는 감정.",
+"examples": [
+"라슴 느끼면서도 계란은 넣었어."
+],
+"createdAt": 1795558806949,
+"seedViews": 16
+},
+{
+"id": "s30",
+"word": "가나다라",
+"lang": "ko",
+"pos": "명사",
+"roots": "가나다라 순서 · 기초",
+"meaning": "무언가를 새로 배울 때 처음부터 다시 시작해야 하는 막막함.",
+"examples": [
+"포토샵 업데이트돼서 다시 가나다라야."
+],
+"createdAt": 1795602006949,
+"seedViews": 2
+},
+{
+"id": "s31",
+"word": "늑폭",
+"lang": "ko",
+"pos": "명사",
+"roots": "늑 늦다 · 폭 폭주",
+"meaning": "늦게 시작해서 마감 직전에 폭주하는 작업 방식.",
+"examples": [
+"이번 과제도 늑폭으로 끝냄."
+],
+"createdAt": 1795645206949,
+"seedViews": 13
+},
+{
+"id": "s32",
+"word": "yay",
+"lang": "en",
+"pos": "감탄사",
+"roots": "yes 예 · ay 아이고",
+"meaning": "좋긴 한데 동시에 피곤한 소식을 들었을 때 나오는 소리.",
+"examples": [
+"프로젝트 붙었대. yay…"
+],
+"createdAt": 1795688406949,
+"seedViews": 5
+},
+{
+"id": "s33",
+"word": "파슝허",
+"lang": "ko",
+"pos": "명사",
+"roots": "파 파워 · 슝 속도 · 허 허탈",
+"meaning": "엄청난 기세로 시작했다가 금방 허탈해지는 의욕.",
+"examples": [
+"운동 파슝허로 끝났어."
+],
+"createdAt": 1795731606949,
+"seedViews": 7
+},
+{
+"id": "s34",
+"word": "어색해",
+"lang": "ko",
+"pos": "형용사",
+"roots": "어 어? · 색 색다른 · 해 해명",
+"meaning": "엘리베이터에서 아는 사람을 만나 할 말을 찾는 몇 초.",
+"examples": [
+"엘베에서 팀장님 만나서 어색해 30초."
+],
+"createdAt": 1795774806949,
+"seedViews": 9
+},
+{
+"id": "s35",
+"word": "특뎌",
+"lang": "ko",
+"pos": "명사",
+"roots": "특 특별히 · 뎌 더디다",
+"meaning": "특별히 하는 건 없는데 하루가 이상하게 더디게 가는 날.",
+"examples": [
+"오늘 특뎌라 시계만 봤어."
+],
+"createdAt": 1795818006949,
+"seedViews": 4
+},
+{
+"id": "s36",
+"word": "goodbye",
+"lang": "en",
+"pos": "감탄사",
+"roots": "good 좋은 · bye 바이",
+"meaning": "좋게 끝내는 척하지만 다시는 보지 않겠다는 마지막 인사.",
+"examples": [
+"그 단톡방은 goodbye 하고 나왔어."
+],
+"createdAt": 1795861206949,
+"seedViews": 27
+},
+{
+"id": "s37",
+"word": "혈곬",
+"lang": "ko",
+"pos": "명사",
+"roots": "혈 피 · 곬 골",
+"meaning": "피곤이 뼛골까지 스며든 상태.",
+"examples": [
+"시험 기간 끝나니까 혈곬 됐어."
+],
+"createdAt": 1795904406949,
+"seedViews": 1
+},
+{
+"id": "s38",
+"word": "짓켈센초",
+"lang": "ko",
+"pos": "명사",
+"roots": "짓 짓다 · 켈 캘린더 · 센 센스 · 초 초조",
+"meaning": "일정을 빼곡하게 짓고 나서 초조해지는 플래너 중독.",
+"examples": [
+"다음 주 짓켈센초 해 놨는데 벌써 숨막혀."
+],
+"createdAt": 1795947606949,
+"seedViews": 15
+},
+{
+"id": "s39",
+"word": "asdf",
+"lang": "en",
+"pos": "감탄사",
+"roots": "키보드 왼손 홈 · 아무렇게나",
+"meaning": "너무 화가 나서 문장 대신 키보드를 손바닥으로 누른 결과물.",
+"examples": [
+"asdfasdf 버스 놓쳤어."
+],
+"createdAt": 1795990806949,
+"seedViews": 3
+},
+{
+"id": "s40",
+"word": "이낭",
+"lang": "ko",
+"pos": "명사",
+"roots": "이 이불 · 낭 낭만",
+"meaning": "이불 속에서만 존재하는 낭만적 계획들.",
+"examples": [
+"유럽 여행 계획은 아직 이낭이야."
+],
+"createdAt": 1796034006949,
+"seedViews": 2
+},
+{
+"id": "s41",
+"word": "집에가고싶다",
+"lang": "ko",
+"pos": "형용사",
+"roots": "집 · 에 · 가고 · 싶다",
+"meaning": "집에 있는데도 '진짜 집'에 가고 싶은 상태.",
+"examples": [
+"집인데 집에가고싶다."
+],
+"createdAt": 1796077206949,
+"seedViews": 36
+},
+{
+"id": "s42",
+"word": "banana",
+"lang": "en",
+"pos": "명사",
+"roots": "ba 바 · na 나 · na 나",
+"meaning": "바쁘다는 말을 나, 나 하며 반복하는 사람.",
+"examples": [
+"걔는 만나면 맨날 banana 해."
+],
+"createdAt": 1796120406949,
+"seedViews": 6
+},
+{
+"id": "s43",
+"word": "오렌지고릴라",
+"lang": "ko",
+"pos": "명사",
+"roots": "오렌지 상큼 · 고릴라 힘",
+"meaning": "상큼하게 시작했다가 힘으로 밀어붙이는 프로젝트.",
+"examples": [
+"처음엔 브랜딩 예쁘게 하자더니 오렌지고릴라됨."
+],
+"createdAt": 1796163606949,
+"seedViews": 5
+},
+{
+"id": "s44",
+"word": "고래미",
+"lang": "ko",
+"pos": "명사",
+"roots": "고래 · 미 미련",
+"meaning": "지난 일에 고래만큼 큰 미련을 품는 상태.",
+"examples": [
+"전 애인 사진 보면서 고래미 중."
+],
+"createdAt": 1796206806949,
+"seedViews": 8
+},
+{
+"id": "s45",
+"word": "핵몽",
+"lang": "ko",
+"pos": "명사",
+"roots": "핵 핵심 · 몽 몽롱",
+"meaning": "회의에서 핵심만 몽롱하게 기억나는 상태.",
+"examples": [
+"회의 내용 핵몽이라 녹음 다시 들어야 해."
+],
+"createdAt": 1796250006949,
+"seedViews": 3
+},
+{
+"id": "s46",
+"word": "idk",
+"lang": "en",
+"pos": "감탄사",
+"roots": "I don't know · 아이디 키",
+"meaning": "생각하기 귀찮을 때 결정권을 상대에게 넘기는 마법의 열쇠.",
+"examples": [
+"뭐 먹을래? idk."
+],
+"createdAt": 1796293206949,
+"seedViews": 12
+},
+{
+"id": "s47",
+"word": "hmm",
+"lang": "en",
+"pos": "감탄사",
+"roots": "hm 흠 · m 음",
+"meaning": "동의하지 않지만 반박하기 귀찮을 때의 소리.",
+"examples": [
+"그 아이디어 좋다고? hmm."
+],
+"createdAt": 1796336406949,
+"seedViews": 7
+},
+{
+"id": "s48",
+"word": "십무",
+"lang": "ko",
+"pos": "명사",
+"roots": "십 열 · 무 무시",
+"meaning": "알림이 열 개 넘게 쌓이면 전부 무시하는 습관.",
+"examples": [
+"단톡 300개 쌓여서 십무 했어."
+],
+"createdAt": 1796379606949,
+"seedViews": 2
+},
+{
+"id": "s49",
+"word": "미쳤다",
+"lang": "ko",
+"pos": "감탄사",
+"roots": "미 미친 · 쳤다 쳤다",
+"meaning": "너무 좋아서 미쳤다고 외치지만 사실 칭찬인 말.",
+"examples": [
+"이 디저트 미쳤다."
+],
+"createdAt": 1796422806949,
+"seedViews": 31
+},
+{
+"id": "s50",
+"word": "brb",
+"lang": "en",
+"pos": "감탄사",
+"roots": "be right back · 바로 백",
+"meaning": "잠깐 자리 비운다고 해 놓고 영영 돌아오지 않는 약속.",
+"examples": [
+"brb 하고 3시간째 연락 없음."
+],
+"createdAt": 1796466006949,
+"seedViews": 9
+},
+{
+"id": "s51",
+"word": "happy",
+"lang": "en",
+"pos": "형용사",
+"roots": "hap 합 · py 피",
+"meaning": "모두가 합쳐 행복해 보이지만 사실 피곤한 단체 사진.",
+"examples": [
+"워크샵 단체사진 happy 하게 찍음."
+],
+"createdAt": 1796509206949,
+"seedViews": 4
+},
+{
+"id": "s52",
+"word": "졸려",
+"lang": "ko",
+"pos": "형용사",
+"roots": "졸 졸업 · 려 려는",
+"meaning": "졸업을 하려는 사람이 늘 달고 사는 상태.",
+"examples": [
+"졸전 앞두고 매일 졸려."
+],
+"createdAt": 1796552406949,
+"seedViews": 17
+},
+{
+"id": "s53",
+"word": "퓹티만",
+"lang": "ko",
+"pos": "명사",
+"roots": "퓹 터짐 · 티 티 나다 · 만 만족",
+"meaning": "작은 성공에 티 나게 만족하는 순간.",
+"examples": [
+"오늘 아침에 일어난 걸로 퓹티만."
+],
+"createdAt": 1796595606949,
+"seedViews": 18
+}
+]

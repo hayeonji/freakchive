@@ -1,0 +1,5 @@
+{
+  "functions": {
+    "api/*.js": { "includeFiles": "lib/**", "maxDuration": 30 }
+  }
+}
