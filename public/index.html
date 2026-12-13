@@ -73,9 +73,6 @@ body.bar #logo{opacity:0}
 .it{transition:transform .7s var(--ease) var(--d,0s),margin-top .45s var(--ease)}
 .bh b{cursor:pointer}
 .n{font-size:.58em;color:var(--o);font-weight:700;margin-left:.2em;align-self:flex-start}
-.stk{flex:none;white-space:nowrap;margin-left:.25em;text-decoration:none}
-.dot{display:inline-block;vertical-align:-.12em;width:.95em;height:.95em;margin:0 .08em;border-radius:50%;background:var(--o);transform:rotate(var(--r));transition:transform .3s cubic-bezier(.3,1.6,.5,1)}
-.dot:hover{transform:scale(1.25) rotate(20deg)}
 .peek{display:grid;grid-template-rows:0fr;transition:grid-template-rows .5s var(--ease),transform .7s var(--ease);transition-delay:0s,var(--d,0s)}
 .peek.open{grid-template-rows:1fr}
 .peek>div{overflow:hidden}
@@ -225,16 +222,14 @@ function render(){
  const all=groups();
  const gs=(st.lang?all.filter(g=>g.lang===st.lang):all).sort({new:(a,b)=>b.last-a.last,views:(a,b)=>b.views-a.views||b.last-a.last,old:(a,b)=>a.first-b.first}[st.sort]);
  if(!gs.length){words.innerHTML=`<p class="state">${all.length?'이 언어로 아카이브된 단어가 아직 없어요.':'아직 아카이브된 단어가 없어요. 오른쪽 위 + 로 첫 단어를 만들어 보세요.'}</p>`;return}
- const vs=all.map(g=>g.views).filter(v=>v>0).sort((a,b)=>b-a);
- const th=vs.length?vs[Math.max(0,Math.ceil(vs.length*.25)-1)]:Infinity;
  const nc=mq.matches?2:4,per=Math.ceil(gs.length/nc);
  let h='';
  for(let c=0;c<nc;c++){
   h+='<div class="col">';
   gs.slice(c*per,(c+1)*per).forEach((g,i)=>{
-   const hot=g.views>=th,x=hash(g.key),d=`--d:${(c*.07+i*.014).toFixed(3)}s`;
+   const d=`--d:${(c*.07+i*.014).toFixed(3)}s`;
    const o=st.open.has(g.key);
-   h+=`<div class="it${st.flash===g.key?' flash':''}${o?' on':''}" style="${d}"><button class="wd" data-k="${esc(g.key)}" aria-expanded="${o}">${esc(g.word)}</button>${g.list.length>1?`<sup class="n">${g.list.length}</sup>`:''}${hot?`<span class="stk">[<button class="dot" data-k="${esc(g.key)}" aria-label="${esc(g.word)} 예문 보기" style="--r:${x%40-20}deg"></button>]</span>`:''}</div>`;
+   h+=`<div class="it${st.flash===g.key?' flash':''}${o?' on':''}" style="${d}"><button class="wd" data-k="${esc(g.key)}" aria-expanded="${o}">${esc(g.word)}</button>${g.list.length>1?`<sup class="n">${g.list.length}</sup>`:''}</div>`;
    h+=`<div class="peek${o?' open':''}" data-k="${esc(g.key)}" style="${d}"><div><div class="box"><div class="bh"><b role="button" tabindex="${o?0:-1}" data-k="${esc(g.key)}" aria-label="${esc(g.word)} 접기">${esc(g.word)}</b><a class="more" href="#w-${esc(g.list.at(-1).id)}" aria-label="${esc(g.word)} 자세히 보기" tabindex="${o?0:-1}"></a></div>${g.list.slice(-3).reverse().map(e=>`<span>${esc(exOf(e))}</span>`).join('')}</div></div></div>`;
   });
   h+='</div>';
@@ -245,7 +240,7 @@ function render(){
 function stateMsg(t){st.loaded=true;words.innerHTML=`<p class="state">${esc(t)}</p>`}
 
 words.addEventListener('click',e=>{
- const d=e.target.closest('.dot,.wd,.bh b');if(!d)return;
+ const d=e.target.closest('.wd,.bh b');if(!d)return;
  const k=d.dataset.k,p=[...words.querySelectorAll('.peek')].find(p=>p.dataset.k===k);
  if(!st.open.has(k)){for(const o of [...st.open])if(o!==k){st.open.delete(o);const q=[...words.querySelectorAll('.peek')].find(x=>x.dataset.k===o);if(q){q.classList.remove('open');const qi=q.previousElementSibling;qi.classList.remove('on');qi.style.marginTop='';qi.querySelector('.wd').setAttribute('aria-expanded',false);q.querySelectorAll('.more,.bh b').forEach(x=>x.tabIndex=-1)}}}
  if(st.open.has(k))st.open.delete(k);else st.open.add(k);
